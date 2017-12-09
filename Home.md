@@ -1,1 +1,7 @@
-Welcome to the assertjGen-gradle-plugin wiki!
+# Version2
+- [English]()
+- [日本語]()
+
+# Version1
+- [English]()
+- [日本語]()

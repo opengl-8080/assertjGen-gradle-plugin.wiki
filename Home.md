@@ -4,4 +4,4 @@
 
 # Version1
 - [English]()
-- [日本語]()
+- [日本語](Version1-in-Japanese)

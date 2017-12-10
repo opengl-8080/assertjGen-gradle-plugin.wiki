@@ -10,7 +10,7 @@ Therefore Version2 can supply same functions as Maven Plugin.
 
 # How to use
 ## Installation
-See [Gradle - Plugin: com.github.opengl-BOBO.assertjGen](https://plugins.gradle.org/plugin/com.github.opengl-BOBO.assertjGen).
+See [Gradle - Plugin: com.github.opengl-BOBO.assertjGen2](https://plugins.gradle.org/plugin/com.github.opengl-BOBO.assertjGen2).
 
 ## What is this?
 This plugin add `assertjGen` task.

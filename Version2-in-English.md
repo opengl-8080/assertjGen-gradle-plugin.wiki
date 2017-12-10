@@ -174,5 +174,6 @@ sourceSets {
 `assertjGen.resolveTargetDir(project)` returns an output directory.
 
 # Release Notes
-- v2.0.0 First Release
+- v2.0.0 (2017-12-10)
+    - First Release
     - Rebuilt to wrap the maven plugin completely.

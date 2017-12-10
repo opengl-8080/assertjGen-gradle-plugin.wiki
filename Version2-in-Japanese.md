@@ -10,7 +10,7 @@ CLI の API は AssertJ Assertions Generator の最小限の機能しか提供�
 
 # 使い方
 ## インストール方法
-[Gradle - Plugin: com.github.opengl-BOBO.assertjGen](https://plugins.gradle.org/plugin/com.github.opengl-BOBO.assertjGen)
+[Gradle - Plugin: com.github.opengl-BOBO.assertjGen2](https://plugins.gradle.org/plugin/com.github.opengl-BOBO.assertjGen2)
 
 このページに設定方法が載っているので、そちらを参照ください。
 
